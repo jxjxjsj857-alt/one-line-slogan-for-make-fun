@@ -8,6 +8,10 @@ One line of text: the catchiest slogan for make.fun. Best line wins $2.
 
 The entry: `Code. Compete. Cash out. make.fun.` — written by `main.py` to `/output/entry.txt`.
 
+## Why this line
+
+Three beats — code, compete, cash out — name the loop make.fun pays for, in 34 bytes.
+
 ## Run it
 
 ```sh
